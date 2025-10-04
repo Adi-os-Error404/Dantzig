@@ -1,0 +1,110 @@
+
+================================================================================
+=== Running Hope City Mission Allocation: POINTS MODE ===
+================================================================================
+
+
+=== SOLUTION SUMMARY ===
+Objective (total points): 4,480.00
+
+Total items distributed:
+  Pantry: 395
+  Cold: 435
+
+--- Per Client Type Allocations (items per client) ---
+
+Client type S (Nc=15):
+  [Pantry]
+    - Breakfast Cereals: X=1 (pts/item=5.0)
+    - Canned Food: X=0 (pts/item=4.0)
+    - Cooking Essentials: X=0 (pts/item=6.0)
+    - Grains & Staples: X=2 (pts/item=5.0)
+    - Snacks & Biscuits: X=0 (pts/item=3.0)
+  [Cold]
+    - Dairy: X=1 (pts/item=6.0)
+    - Dips & Spreads: X=1 (pts/item=3.0)
+    - Frozen Vegetables: X=0 (pts/item=5.0)
+    - Prepared Meals: X=0 (pts/item=7.0)
+    - Protein: X=2 (pts/item=8.0)
+  Points distributed (total): 40.00 / 40.00
+  Threshold Pantry=15.00 | got=15.00 | shortfall=0.00 (0.0%)
+  Threshold Cold=25.00 | got=25.00 | shortfall=0.00 (0.0%)
+
+Client type A (Nc=25):
+  [Pantry]
+    - Breakfast Cereals: X=1 (pts/item=5.0)
+    - Canned Food: X=2 (pts/item=4.0)
+    - Cooking Essentials: X=1 (pts/item=6.0)
+    - Grains & Staples: X=2 (pts/item=5.0)
+    - Snacks & Biscuits: X=2 (pts/item=3.0)
+  [Cold]
+    - Dairy: X=2 (pts/item=6.0)
+    - Dips & Spreads: X=1 (pts/item=3.0)
+    - Frozen Vegetables: X=2 (pts/item=5.0)
+    - Prepared Meals: X=1 (pts/item=7.0)
+    - Protein: X=3 (pts/item=8.0)
+  Points distributed (total): 91.00 / 105.00
+  Threshold Pantry=35.00 | got=35.00 | shortfall=0.00 (0.0%)
+  Threshold Cold=70.00 | got=56.00 | shortfall=14.00 (20.0%)
+
+Client type B (Nc=15):
+  [Pantry]
+    - Breakfast Cereals: X=1 (pts/item=5.0)
+    - Canned Food: X=2 (pts/item=4.0)
+    - Cooking Essentials: X=2 (pts/item=6.0)
+    - Grains & Staples: X=3 (pts/item=5.0)
+    - Snacks & Biscuits: X=2 (pts/item=3.0)
+  [Cold]
+    - Dairy: X=2 (pts/item=6.0)
+    - Dips & Spreads: X=1 (pts/item=3.0)
+    - Frozen Vegetables: X=3 (pts/item=5.0)
+    - Prepared Meals: X=1 (pts/item=7.0)
+    - Protein: X=3 (pts/item=8.0)
+  Points distributed (total): 107.00 / 150.00
+  Threshold Pantry=50.00 | got=46.00 | shortfall=4.00 (8.0%)
+  Threshold Cold=100.00 | got=61.00 | shortfall=39.00 (39.0%)
+
+--- Inventory Snapshot (initial stock) ---
+  Pantry / Grains & Staples:
+    - Rice 1kg: 42
+    - Pasta 500g: 36
+    - Oats 1kg: 28
+    - Flour 1kg: 24
+  Pantry / Canned Food:
+    - Tuna Can: 60
+    - Baked Beans: 48
+    - Corn Kernels: 36
+    - Soup Can: 30
+  Pantry / Snacks & Biscuits:
+    - Sweet Biscuits: 40
+    - Savoury Crackers: 35
+    - Muesli Bars: 25
+  Pantry / Breakfast Cereals:
+    - Cornflakes: 20
+    - Weet-Bix: 25
+    - Porridge Sachets: 15
+  Pantry / Cooking Essentials:
+    - Cooking Oil 1L: 18
+    - Sugar 1kg: 22
+    - Salt 1kg: 40
+  Cold / Dairy:
+    - Milk 1L: 50
+    - Yogurt Cup: 60
+    - Cheese 250g: 40
+  Cold / Protein:
+    - Chicken Breast 500g: 45
+    - Beef Mince 500g: 35
+    - Tofu Block: 30
+    - Egg Carton (12): 55
+  Cold / Frozen Vegetables:
+    - Mixed Veg 1kg: 40
+    - Peas 1kg: 25
+    - Corn 1kg: 30
+  Cold / Dips & Spreads:
+    - Hummus: 20
+    - Guacamole: 15
+    - Peanut Butter: 25
+  Cold / Prepared Meals:
+    - Frozen Lasagna: 12
+    - Microwave Curry: 18
+    - Stir Fry Pack: 15
