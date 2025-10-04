@@ -1,0 +1,109 @@
+{
+    "Pantry": {
+        "Grains & Staples": {
+            "must_have": true,
+            "max_items_per_client": 3,
+            "points_per_item": 5,
+            "items": {
+                "Rice 1kg": 42,
+                "Pasta 500g": 36,
+                "Oats 1kg": 28,
+                "Flour 1kg": 24
+            }
+        },
+        "Canned Food": {
+            "must_have": false,
+            "max_items_per_client": 2,
+            "points_per_item": 4,
+            "items": {
+                "Tuna Can": 60,
+                "Baked Beans": 48,
+                "Corn Kernels": 36,
+                "Soup Can": 30
+            }
+        },
+        "Snacks & Biscuits": {
+            "must_have": false,
+            "max_items_per_client": 2,
+            "points_per_item": 3,
+            "items": {
+                "Sweet Biscuits": 40,
+                "Savoury Crackers": 35,
+                "Muesli Bars": 25
+            }
+        },
+        "Breakfast Cereals": {
+            "must_have": true,
+            "max_items_per_client": 2,
+            "points_per_item": 5,
+            "items": {
+                "Cornflakes": 20,
+                "Weet-Bix": 25,
+                "Porridge Sachets": 15
+            }
+        },
+        "Cooking Essentials": {
+            "must_have": false,
+            "max_items_per_client": 2,
+            "points_per_item": 6,
+            "items": {
+                "Cooking Oil 1L": 18,
+                "Sugar 1kg": 22,
+                "Salt 1kg": 40
+            }
+        }
+    },
+    "Cold": {
+        "Dairy": {
+            "must_have": true,
+            "max_items_per_client": 2,
+            "points_per_item": 6,
+            "items": {
+                "Milk 1L": 50,
+                "Yogurt Cup": 60,
+                "Cheese 250g": 40
+            }
+        },
+        "Protein": {
+            "must_have": true,
+            "max_items_per_client": 3,
+            "points_per_item": 8,
+            "items": {
+                "Chicken Breast 500g": 45,
+                "Beef Mince 500g": 35,
+                "Tofu Block": 30,
+                "Egg Carton (12)": 55
+            }
+        },
+        "Frozen Vegetables": {
+            "must_have": false,
+            "max_items_per_client": 3,
+            "points_per_item": 5,
+            "items": {
+                "Mixed Veg 1kg": 40,
+                "Peas 1kg": 25,
+                "Corn 1kg": 30
+            }
+        },
+        "Dips & Spreads": {
+            "must_have": false,
+            "max_items_per_client": 1,
+            "points_per_item": 3,
+            "items": {
+                "Hummus": 20,
+                "Guacamole": 15,
+                "Peanut Butter": 25
+            }
+        },
+        "Prepared Meals": {
+            "must_have": false,
+            "max_items_per_client": 2,
+            "points_per_item": 7,
+            "items": {
+                "Frozen Lasagna": 12,
+                "Microwave Curry": 18,
+                "Stir Fry Pack": 15
+            }
+        }
+    }
+}
